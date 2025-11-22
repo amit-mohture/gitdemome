@@ -1,0 +1,11 @@
+Git codes 
+git --version
+git config --global user.name "amit"
+git config --global user.mail "amitmohture7350@gmail.com"
+git config --list
+git init
+ git add app.py ((file name and all ))
+git commit -m "app.py added in evenodd" (( to start tracking ))
+git status ((to know what has changed))
+git logs (( to see who has commited or used))
+git log --1 (( to see id of commit))
